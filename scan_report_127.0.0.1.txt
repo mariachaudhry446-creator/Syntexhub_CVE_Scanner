@@ -1,0 +1,25 @@
+============================================================
+CVE VULNERABILITY SCAN REPORT
+============================================================
+Target: 127.0.0.1
+Scan Time: Fri Jun  5 18:02:35 2026
+============================================================
+
+OPEN PORTS FOUND:
+------------------------------
+Port 445: SMB
+  Banner: No banner retrieved
+
+Port 8080: HTTP-Alt
+  Banner: No banner retrieved
+
+VULNERABILITIES FOUND:
+------------------------------
+CVE ID: CVE-2020-0796
+Severity: CRITICAL
+Description: SMBGhost RCE
+------------------------------
+CVE ID: CVE-2017-0144
+Severity: CRITICAL
+Description: EternalBlue
+------------------------------
